@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vuu Khanh Duy — Senior SRE / Platform & DevOps Engineer</title>
+  <title>Vuu Khanh Duy — DevOps / Site Reliability Engineer</title>
   <style>
     :root {
       --bg: #ffffff;
@@ -40,17 +40,14 @@
     }
 
     .resume {
-      border: 1px solid var(--border);
-      border-radius: 12px;
       background: var(--bg);
-      overflow: hidden;
     }
 
     header {
       display: grid;
       grid-template-columns: 2fr 1fr;
       gap: 20px;
-      padding: 22px 24px;
+      padding: 8px 0 18px;
       border-bottom: 1px solid var(--border);
       align-items: start;
     }
@@ -100,7 +97,7 @@
     }
 
     section {
-      padding: 16px 24px;
+      padding: 16px 0;
     }
 
     section + section {
@@ -267,13 +264,12 @@
         padding: 0;
       }
 
-      .resume {
-        border: 1px solid var(--border);
-        border-radius: 8px;
+      header {
+        padding: 0 0 12px;
       }
 
-      header, section {
-        padding: 12px 16px;
+      section {
+        padding: 12px 0;
       }
 
       .item {
@@ -296,9 +292,9 @@
       <header>
         <div>
           <h1>Vuu Khanh Duy</h1>
-          <div class="role">Senior Site Reliability Engineer (SRE) · Platform &amp; DevOps</div>
+          <div class="role">DevOps / Site Reliability Engineer</div>
           <p class="summary">
-            SRE with 5+ years of experience operating and scaling production systems on Kubernetes, AWS, and GCP. Specializes in Terraform, GitOps, observability, and self-service platform tooling that improves system reliability, security, and delivery speed.
+            DevOps / Site Reliability Engineer with 5+ years of experience running production systems on Kubernetes, AWS, and GCP. Focused on CI/CD automation, vulnerability management, GitOps, and observability to improve delivery speed, security, and reliability.
           </p>
         </div>
 
@@ -336,11 +332,12 @@
             <div class="meta">11/2025 – Present · Ho Chi Minh City</div>
           </div>
           <ul>
-            <li>Handled day-to-day production operations and on-call incident response on GCP, maintaining Argo CD GitOps and self-service CI/CD workflows.</li>
-            <li>Built a self-service database migration workflow for Cloud SQL, Spanner, and AlloyDB, enabling engineering teams to run safer, standardized migrations with minimal SRE intervention.</li>
-            <li>Automated GKE cluster upgrades using rollout sequence across environments, reducing manual effort and upgrade disruption risks.</li>
-            <li>Implemented an automated CVE lifecycle workflow with Dependabot and Dependency-Track across the SDLC, reducing security vulnerabilities by ~70% organization-wide.</li>
-            <li>Built an AI/LLM-powered SRE bot to accelerate incident tracing and automate pull request reviews, speeding up root-cause investigation and code review cycles.</li>
+            <li>Implemented an automated CVE lifecycle with Dependabot, Trivy, and Dependency-Track across the SDLC, reducing open CVEs by ~70% organization-wide.</li>
+            <li>Built a self-service database migration workflow for Cloud SQL, Spanner, and AlloyDB, enabling engineering teams to execute standardized migrations safely with minimal SRE intervention.</li>
+            <li>Automated GKE cluster upgrades using a controlled rollout sequence across environments, reducing manual effort and upgrade disruption risks.</li>
+            <li>Built an AI/LLM-powered SRE bot integrated with the observability and alert stack (Prometheus, Mimir, Grafana, Quickwit, KeepHQ) to automate initial incident tracing and pull request reviews.</li>
+            <li>Standardized self-service CI/CD workflows (GitHub Actions, Argo Workflows) and Argo CD GitOps deployments on GCP, enforcing pull request-based governance and accelerating service onboarding.</li>
+            <li>Configured Privileged Access Management (PAM) for Just-In-Time (JIT) least-privilege access, supported migrating services and databases to a Shared VPC, and handled production incidents through scheduled on-call rotations.</li>
           </ul>
         </article>
 
@@ -350,11 +347,12 @@
             <div class="meta">11/2021 – 10/2025 · Ho Chi Minh City</div>
           </div>
           <ul>
-            <li>Standardized deployment and release workflows for 100+ microservices on AWS EKS using reusable Helm charts, GitLab CI/CD, and Semantic Versioning (SemVer), eliminating release conflicts and accelerating delivery.</li>
-            <li>Optimized Maven build processes with dependency caching and parallel execution, significantly reducing average CI build times across Java microservices.</li>
-            <li>Automated provisioning and management of AWS infrastructure (VPC, EKS, RDS, S3, Secrets Manager) using Terraform, cutting environment setup time and ensuring consistency.</li>
+            <li>Standardized deployment and release workflows for 100+ microservices on AWS EKS using reusable Helm charts, GitLab CI/CD, Jenkins, and Semantic Versioning (SemVer) across all development teams, eliminating release conflicts and accelerating delivery.</li>
+            <li>Optimized Maven builds with dependency caching and parallel execution, significantly reducing CI build times.</li>
+            <li>Automated provisioning and management of AWS infrastructure (VPC, EKS, RDS, S3, Secrets Manager) with Terraform, cutting environment setup time and keeping environments consistent.</li>
             <li>Architected centralized observability using Elastic Stack and Elastic APM across 100+ microservices, unifying logs, metrics, and distributed traces to speed up troubleshooting.</li>
-            <li>Hardened cluster and edge security via IAM Roles for Service Accounts (IRSA), NGINX Ingress with ModSecurity (WAF), and Cloudflare (DDoS mitigation, CDN caching), while supporting Redis, Kafka, and RDS/DMS migrations.</li>
+            <li>Hardened cluster and edge security with IAM Roles for Service Accounts (IRSA), NGINX Ingress with ModSecurity (WAF), and Cloudflare (DDoS mitigation, CDN caching).</li>
+            <li>Maintained production environments for high availability and stability, including operating Redis and Kafka and executing low-downtime RDS/DMS database migrations.</li>
           </ul>
         </article>
 
@@ -364,9 +362,8 @@
             <div class="meta">05/2023 – 12/2023 · Freelance · Remote</div>
           </div>
           <ul>
-            <li>Designed cost-effective, scalable AWS infrastructure on ECS Fargate managed via Terraform to standardize service deployment and simplify long-term maintenance.</li>
-            <li>Built end-to-end CI/CD pipelines for Java services using Git, CodeBuild, CodePipeline, and CodeArtifact, paired with Bash and Python automation scripts.</li>
-            <li>Integrated Datadog Agent to collect application metrics and logs for proactive monitoring and faster incident resolution.</li>
+            <li>Designed AWS infrastructure on ECS Fargate with Terraform and built CI/CD pipelines for Java services using CodeBuild, CodePipeline, and CodeArtifact.</li>
+            <li>Integrated Datadog for application metrics and logs, enabling proactive monitoring and faster incident resolution.</li>
           </ul>
         </article>
 
@@ -421,20 +418,30 @@
                 <span class="chip">GitLab CI</span>
                 <span class="chip">Jenkins</span>
                 <span class="chip">GitHub Actions</span>
+                <span class="chip">Argo Workflows</span>
                 <span class="chip">Python</span>
                 <span class="chip">Golang</span>
                 <span class="chip">Bash</span>
               </div>
             </div>
             <div class="skill-row">
-              <div class="skill-label">Observability &amp; Security</div>
+              <div class="skill-label">Observability</div>
               <div class="chips">
+                <span class="chip">Prometheus &amp; Mimir</span>
+                <span class="chip">Grafana</span>
+                <span class="chip">Quickwit</span>
                 <span class="chip">Elastic Stack</span>
-                <span class="chip">Grafana &amp; Prometheus</span>
                 <span class="chip">Datadog</span>
+                <span class="chip">KeepHQ</span>
+              </div>
+            </div>
+            <div class="skill-row">
+              <div class="skill-label">Security</div>
+              <div class="chips">
                 <span class="chip">Dependency-Track</span>
                 <span class="chip">SonarQube</span>
-                <span class="chip">Trivy &amp; Dependabot</span>
+                <span class="chip">Trivy</span>
+                <span class="chip">Dependabot</span>
               </div>
             </div>
           </div>
